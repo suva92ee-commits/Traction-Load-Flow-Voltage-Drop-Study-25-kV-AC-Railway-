@@ -1,0 +1,11 @@
+spacing_km,feeding,scenario,min_voltage_kv,max_voltage_kv,p5_voltage_kv,max_tss_loading_pct,energy_loss_pct,mean_load_mw,peak_load_mw,pct_time_below_19kv,pct_time_below_17_5kv,no_solution_steps,solved_all_steps
+30,Bridged (SP closed),Peak,24.75,26.73,24.81,64.0,2.34,17.65,20.25,0.0,0.0,0,True
+30,Isolated (SP open),Peak,22.52,27.0,23.36,100.7,3.03,17.65,20.25,0.0,0.0,0,True
+40,Bridged (SP closed),Peak,23.37,26.47,23.65,79.6,3.84,23.36,27.6,0.0,0.0,0,True
+40,Isolated (SP open),Peak,20.45,26.69,21.17,105.7,4.55,23.36,27.6,0.0,0.0,0,True
+50,Bridged (SP closed),Peak,22.02,26.11,22.03,110.4,6.14,29.11,33.9,0.0,0.0,0,True
+50,Isolated (SP open),Peak,19.65,26.28,20.02,114.8,6.49,29.11,33.9,1.4,1.4,5,False
+60,Bridged (SP closed),Peak,18.97,25.76,19.09,128.0,10.05,34.9,37.05,1.1,0.0,0,True
+60,Isolated (SP open),Peak,15.36,25.95,17.38,139.7,10.5,34.9,37.05,58.7,24.7,62,False
+70,Bridged (SP closed),Peak,14.38,25.09,14.38,147.4,15.58,40.43,46.05,100.0,90.0,284,False
+70,Isolated (SP open),Peak,18.02,25.05,18.02,119.2,12.72,40.43,46.05,100.0,95.0,343,False

@@ -1,0 +1,109 @@
+{
+  "corridor": {
+    "length_km": 50.0,
+    "r_ohm_per_km": 0.2,
+    "x_ohm_per_km": 0.45,
+    "e_source_kv": 27.0,
+    "tss_rating_mva": 21.6,
+    "tss_r_ohm": 0.34,
+    "tss_x_ohm": 3.65,
+    "station_fractions": [
+      0.22,
+      0.48,
+      0.74
+    ]
+  },
+  "limits": {
+    "umax2_kv": 29.0,
+    "umax1_kv": 27.5,
+    "un_kv": 25.0,
+    "umin1_kv": 19.0,
+    "umin2_kv": 17.5
+  },
+  "train_kinds": {
+    "emu": {
+      "p_max_mw": 3.0,
+      "cruise_frac": 0.45,
+      "speed_kmph": 55.0,
+      "pf": 0.9,
+      "stops_at_stations": true,
+      "accel_len_km": 1.5,
+      "coast_len_km": 1.0
+    },
+    "express": {
+      "p_max_mw": 4.5,
+      "cruise_frac": 0.7,
+      "speed_kmph": 90.0,
+      "pf": 0.95,
+      "stops_at_stations": false
+    },
+    "freight": {
+      "p_max_mw": 6.0,
+      "cruise_frac": 0.8,
+      "speed_kmph": 45.0,
+      "pf": 0.95,
+      "stops_at_stations": false
+    }
+  },
+  "traffic_scenarios": {
+    "Light": {
+      "emu": 60,
+      "express": 120,
+      "freight": 120
+    },
+    "Base": {
+      "emu": 30,
+      "express": 60,
+      "freight": 60
+    },
+    "Peak": {
+      "emu": 20,
+      "express": 40,
+      "freight": 40
+    },
+    "Heavy": {
+      "emu": 15,
+      "express": 30,
+      "freight": 30
+    },
+    "Congested": {
+      "emu": 12,
+      "express": 24,
+      "freight": 24
+    }
+  },
+  "simulation": {
+    "duration_min": 180,
+    "time_step_s": 30
+  },
+  "studies": {
+    "spacing_km": [
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "capacitor_mvar": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "source_voltage_kv": [
+      26.0,
+      27.0,
+      27.5
+    ],
+    "spacing_study_scenario": "Peak",
+    "capacitor_study_scenarios": [
+      "Heavy",
+      "Light"
+    ],
+    "source_voltage_scenarios": [
+      "Heavy",
+      "Light"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+scenario,scenario_order,headway_emu_min,headway_express_min,headway_freight_min
+Light,1,60,120,120
+Base,2,30,60,60
+Peak,3,20,40,40
+Heavy,4,15,30,30
+Congested,5,12,24,24

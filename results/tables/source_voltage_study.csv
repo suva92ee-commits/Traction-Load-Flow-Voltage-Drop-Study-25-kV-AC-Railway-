@@ -1,0 +1,13 @@
+scenario,e_source_kv,feeding,min_voltage_kv,max_voltage_kv,p5_voltage_kv,max_tss_loading_pct,energy_loss_pct,mean_load_mw,peak_load_mw,pct_time_below_19kv,pct_time_below_17_5kv,no_solution_steps,solved_all_steps
+Heavy,26.0,Bridged (SP closed),16.82,24.37,17.01,140.8,10.87,38.83,44.85,41.6,13.3,0,True
+Heavy,26.0,Isolated (SP open),15.12,24.5,15.73,148.7,11.08,38.83,44.85,100.0,43.2,120,False
+Heavy,27.0,Bridged (SP closed),18.91,25.51,19.04,135.1,9.4,38.83,44.85,5.0,0.0,0,True
+Heavy,27.0,Isolated (SP open),14.61,25.78,15.84,169.9,9.97,38.83,44.85,38.2,29.9,72,False
+Heavy,27.5,Bridged (SP closed),19.81,26.07,19.92,133.2,8.82,38.83,44.85,0.0,0.0,0,True
+Heavy,27.5,Isolated (SP open),16.09,26.31,16.8,160.5,9.37,38.83,44.85,34.9,24.9,60,False
+Light,26.0,Bridged (SP closed),23.63,25.92,24.09,63.1,2.45,9.7,15.75,0.0,0.0,0,True
+Light,26.0,Isolated (SP open),22.13,26.0,22.57,80.4,3.25,9.7,15.75,0.0,0.0,0,True
+Light,27.0,Bridged (SP closed),24.74,26.92,25.17,63.0,2.26,9.7,15.75,0.0,0.0,0,True
+Light,27.0,Isolated (SP open),23.35,27.0,23.75,80.1,2.98,9.7,15.75,0.0,0.0,0,True
+Light,27.5,Bridged (SP closed),25.3,27.43,25.72,63.0,2.17,9.7,15.75,0.0,0.0,0,True
+Light,27.5,Isolated (SP open),23.95,27.5,24.34,80.0,2.86,9.7,15.75,0.0,0.0,0,True
